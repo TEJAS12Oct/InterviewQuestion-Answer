@@ -1,0 +1,2746 @@
+Q1/*separate n digit number*/
+import java.util.*;
+    class Q1
+  {
+     public static void main(String [] args) 
+      {
+         int i,rem,n;
+         Scanner s=new Scanner(System.in);  
+        System.out.println("Enter the number");
+ 	n=s.nextInt();
+       while(n!=0)
+	{
+           rem=n%10;
+          System.out.println(rem+" ");
+           n=n/10;
+        }
+     }
+  }
+ ==========================================================================
+Q2/* 2: Find the even and odd*/
+import java.util.*;
+   class Q2
+   {
+     public static void main(String [] args)
+      {
+         Scanner s=new Scanner(System.in);
+        int n,rem,c;
+	c=0;
+       
+       System.out.println("Enter the number");
+       n=s.nextInt();
+       while(n!=0)
+      {
+        rem=n%10;
+         
+        if(rem%2==0)
+ 	  c++;
+           System.out.println(rem+" ");
+           n=n/10;
+       }
+          
+         System.out.println("The count is"+c);
+    
+         
+      }
+ }
+===========================================================================
+Q3/*3: Find the sum of even and odd*/
+import java.util.*;
+  class Q3
+   {
+      public static void main(String [] args)
+      {
+	Scanner s=new Scanner (System.in);
+	System.out.println("Enter the number");
+         int n=s.nextInt();
+        int rem,se,so,c,e;
+ 	so=0; se=0; c=0; e=0;
+         
+          
+          while(n!=0)
+  	{
+	   rem=n%10;
+ 	  if(rem%2==0)
+ 	    {
+ 	      se=se+rem;
+ 		c++;
+             }
+              else
+		{
+		so=so+rem;
+       		e++;
+		}
+  		System.out.print(rem+" ");
+		n=n/10;
+	}
+         System.out.println("The sum of even = "+se);	
+	 System.out.println("The sum of odd = "+so);
+	 System.out.println("The count of even = "+c);
+	 System.out.println("The count of odd = "+e);
+    }
+ }
+=============================================================================
+Q4/*4: reverse of the number*/
+import java.util.*;
+   class Q4
+    {
+     public static void main(String []args)
+       {
+ 	int rem,rev,n,a;
+           rev=0;
+	Scanner s=new Scanner (System.in);
+	System.out.println("Enter the number");
+	n=s.nextInt();
+        a=n;
+       while(n!=0)
+        {
+          rem=n%10;      //980 
+ 	  rev=rev*10+rem;
+           n=n/10;
+        }
+       System.out.println("The reverse number is= "+rev+" ");
+     }
+   }
+======================================================================
+Q5import java.util.*;
+   class Q5
+     {
+ 	public static void main(String []args)
+       {
+	int i,n,rev,rem,a;
+ 	rev=0;
+	
+	Scanner s=new Scanner(System.in);
+	System.out.println("Enter the number");
+	n=s.nextInt();
+	a=n;
+	while(n!=0)
+	{
+         rem=n%10;	
+	   rev=rev*10+rem;
+	   n=n/10;
+ 	}
+   	  System.out.println(rev+" ");
+ 	   if(a==rev)
+             System.out.println("Palindrome");
+          else
+	     System.out.println("Not Palindrome");
+        }
+	}
+ 	 		 
+=========================================================================================================================
+Q6//////ARMATRONG_NUMBER////////////
+package Friday_Test;
+import java.util.*;
+public class Armstrong_Number {
+
+    public static void main(String args[]) {
+        Scanner x = new Scanner(System.in);
+
+        int n, a, rem, arm = 0;
+        System.out.println("Enter any number");
+        n = x.nextInt();
+        a = n;
+        while (n != 0) {
+            rem = n % 10;
+            arm = arm + rem * rem * rem;
+            n = n / 10;
+
+        }
+            if (arm == n)
+            {
+                System.out.println("Arm strong Num");
+            } else {
+                System.out.println("Not Arm strong Num");
+
+
+        }
+
+    }
+}
+==============================================================================
+Q7///////////////Fabbnnoci series////////////////////
+package Friday_Test;
+import java.util.*;
+public class Fibonaccies_Series
+{
+    public static void main(String args[])
+    {
+        Scanner x=new Scanner(System.in);
+        int n1=0,n2=1,n3,n,i;
+        System.out.println("Enter Terms");
+        n=x.nextInt();
+        System.out.println("First two terms");
+        System.out.println(n1+" "+n2);
+        for(i=1;i<=n-2;i++)  // 0,1,1,2,3,5,8.....n;
+        {
+           n3=n1+n2;
+           System.out.println(n3);
+           n1=n2;
+           n2=n3;
+
+        }
+
+    }
+}
+O/p===
+Enter the number
+1
+2
+7
+-8
+6
+-5
+The array of element is
+1
+2
+7
+-8
+6
+-5
+The positive number
+1
+2
+7
+6
+The negative number
+-8
+-5
+
+======================================================================
+Q8/*Factorial*/
+import java.util.*;
+   class Q7
+  {
+	public static void main(String [] args)
+	{
+    	Scanner s=new Scanner (System.in);
+ 	int i,fact,n;
+          i=1; fact=1;
+       System.out.println("Enter the number");
+       n=s.nextInt();
+       while(i<=n)
+       {
+         fact=fact*i;
+ 	  i++;
+        }
+ 	System.out.println("The factorial number is = "+fact);
+      }
+     }
+================================================================================================================================   
+Q9   /*10 :prime number*/
+import java.util.*;
+   class Q6
+  {
+	public static void main(String [] args)
+	{
+    	Scanner s=new Scanner (System.in);
+ 	int i,n,rem,rev;
+         i=2;
+        System.out.println("Enter the number");
+   	 n=s.nextInt();
+        while(n!=0)
+        {
+	  rem=n%10;
+          if(rem%i==0)
+	  break;
+ 	i++;
+         }
+         if(i==n)
+           System.out.println("The number is prime");
+ 	  else
+ 	    System.out.println("The number is not prime");
+      }
+  }
+ =====================================================================================================================
+=======ARRAYPROBLEMS=======ARRAYPROBLEMS=======ARRAYPROBLEMS================	
+Q10: WAP to replace all the 0’s with 1’s in your array. Your array is [26, 0, 67, 45, 0, 78, 
+    54, 34, 10, 0, 34] 
+ 
+
+class Q19
+{
+public static void main(String args[])
+{
+int i,c;
+int a[]={26,0,67,45,0,78,54,34,10,0,34};
+int k=0;
+c=0;
+for(i=0;i<a.length;i++)
+{
+if(a[i]==k)
+{
+a[i]=1;
+}
+}
+for(i=0;i<a.length;i++)
+System.out.print(a[i]+" ");
+}
+}  
+OutPut:
+       D:\Array>javac Q19.java
+       D:\Array>java Q19
+       26 1 67 45 1 78 54 34 10 1 34
+===================================================================================================================================
+Q11.Wap enter an array and find the duplicate element and also count of that.
+     
+
+import java.util.*;
+class Dup
+{
+public static void main(String args[])
+{
+Scanner x=new Scanner(System.in);
+int a[]=new int [7];
+int i,j,c=0;
+System.out.println("Enter ant element ");
+for(i=0;i<a.length;i++)
+{
+a[i]=x.nextInt();
+}
+System.out.println("Element of Array");
+for(i=0;i<a.length;i++)
+{
+System.out.println(a[i]);
+}
+System.out.println("Duplicate Searching ");
+for(i=0;i<a.length;i++)
+{
+for(j=i+1;j<a.length;j++)
+{
+if(a[i]==a[j])
+{
+System.out.println(a[j]);
+c++;
+}
+}
+}
+System.out.println("Duplicate value="+c);
+}
+}
+OutPut:
+      D:\Array>javac Dup.java
+      D:\Array>java Dup
+Enter ant element
+1
+2
+3
+4
+5
+6
+2
+Element of Array
+1
+2
+3
+4
+5
+6
+2
+Duplicate Searching
+2
+Duplicate value=1
+=======================================================================================================================
+Q12.Wap enter an array and search any particular element and find the count.
+
+import java.util.*;
+class Searchcount
+{
+public static void main(String args[])
+{
+Scanner x=new Scanner(System.in);
+int a[]=new int [7];
+int i,n,c=0;
+System.out.println("Enter ant element ");
+for(i=0;i<a.length;i++)
+{
+a[i]=x.nextInt();
+}
+System.out.println("Element of Array");
+for(i=0;i<a.length;i++)
+{
+System.out.println(a[i]);
+}
+System.out.println("Searching element");
+n=x.nextInt();
+System.out.println("Search element");
+for(i=0;i<a.length;i++)
+{
+if(a[i]==n)
+{
+System.out.println(a[i]);
+c++;
+}
+}
+System.out.println("Found="+c+"\tTimes");
+}
+}
+
+OUTPUT:
+      D:\Array>javac Searchcount.java
+
+D:\Array>java Searchcount
+Enter ant element
+1
+2
+3
+2
+3
+4
+3
+Element of Array
+1
+2
+3
+2
+3
+4
+3
+Searching element
+3
+Search element
+3
+3
+3
+Found=3 Times
+=========================================================================================================================
+Q13.Wap enter an array and print the element which is on odd position.
+
+import java.util.*;
+class Set2
+{
+public static void main(String args[])
+{
+Scanner x=new Scanner (System.in);
+int a[]=new int[9];
+int i,c=0;
+System.out.println("Enter element of Array");
+for(i=0;i<a.length;i++)
+{
+a[i]=x.nextInt();
+}
+System.out.println("Element Of Array");
+for(i=0;i<a.length;i++)
+{
+System.out.println(a[i]);
+}
+System.out.println("Odd Position Element");
+for(i=0;i<a.length;i++)
+{
+if(i%2==1)     //////////////FOR EVEN if(i%2==0)
+{
+System.out.println(a[i]);
+c++;
+}
+}
+System.out.println("Count="+c);
+}
+}
+
+Output:D:\Array>java Set2
+Enter element of Array
+1
+2
+3
+4
+5
+5
+6
+6
+7
+Element Of Array
+1
+2
+3
+4
+5
+5
+6
+6
+7
+Odd Position Element
+2
+4
+5
+6
+Count=4
+========================================================================================
+Q14.Wap enter an array and print it in reverse order.
+
+
+
+import java.util.*;
+class Set21
+{
+public static void main(String args[])
+{
+Scanner x=new Scanner (System.in);
+int a[]=new int[8];
+int i;
+System.out.println("Enter element Of Array");
+for(i=0;i<a.length;i++)
+{
+a[i]=x.nextInt();
+}
+System.out.println("Element of Array");
+for(i=0;i<a.length;i++)
+{
+System.out.println(a[i]);
+}
+System.out.println("Reversing order Element");
+for(i=a.length-1;i>=0;i--)
+{
+System.out.println(a[i]);
+}
+}
+}
+
+OUTPUT:
+      D:\Array>javac Set21.java
+
+D:\Array>java Set21
+Enter element Of Array
+1
+2
+3
+4
+5
+6
+7
+8
+Element of Array
+1
+2
+3
+4
+5
+6
+7
+8
+Reversing order Element
+8
+7
+6
+5
+4
+3
+2
+1
+=============================================================================
+Q15.Java Program to print the  square of the elements of an array present on odd position.
+
+import java.util.*;
+class Square
+{
+public static void main(String args[])
+{
+Scanner x=new Scanner (System.in);
+int a[]=new int[8];
+int i;
+System.out.println("Enter elemet of Array");
+for(i=0;i<a.length;i++)
+{
+a[i]=x.nextInt();
+}
+System.out.println("Square of odd Position");
+for(i=0;i<a.length;i++)
+{
+if(i%2==1)   ////////////////FOR EVEN if(i%2==0)
+{
+System.out.println((a[i]*a[i]));
+}
+}
+}
+}
+OUTPUT:
+       D:\Array>javac Square.java
+
+D:\Array>java Square
+Enter elemet of Array
+2
+3
+4
+5
+6
+7
+8
+9
+Square of odd Position
+9
+25
+49
+81
+===================================================================================
+ Q16.Wap enter an array and sort that in accending order.
+
+import java.util.*;
+class Q3
+{
+public static void main(String args[])
+{
+Scanner x=new Scanner (System.in);
+int a[]=new int [7];
+int i,j,k;
+System.out.println("Element of Array");
+for(i=0;i<a.length;i++)
+{
+a[i]=x.nextInt();
+}
+System.out.println("Accending Order");
+for(i=0;i<a.length;i++)
+{
+for(j=i+1;j<a.length;j++)
+{
+if(a[i]>a[j])///////////////if(a[i]<a[j])
+{
+k=a[j];
+a[j]=a[i];
+a[i]=k;
+}
+}
+}
+for(i=0;i<a.length;i++)
+{
+System.out.println(a[i]);
+}
+}
+} 
+==========================================================================================================================
+ Q17.Wap enter an array and find the second max element.
+
+ANS=
+   
+   import java.util.*;
+class Q5
+{
+public static void main(String args[])
+{
+Scanner x=new Scanner (System.in);
+int a[]=new int [7];
+int i,j,k;
+System.out.println("Element of Array");
+for(i=0;i<a.length;i++)
+{
+a[i]=x.nextInt();
+}
+System.out.println("Deccending Order");
+for(i=0;i<a.length;i++)
+{
+for(j=i+1;j<a.length;j++)
+{
+if(a[i]<a[j])
+{
+k=a[j];
+a[j]=a[i];
+a[i]=k;
+}
+}
+}
+for(i=0;i<a.length;i++)
+{
+System.out.println(a[i]);
+}
+System.out.println("Max Second Number is="+a[1]);
+
+}
+}
+============================================================================================================
+Q18.Wap enter an array and find the second min element.
+
+ANS=
+    
+   import java.util.*;
+class Q6
+{
+public static void main(String args[])
+{
+Scanner x=new Scanner (System.in);
+int a[]=new int [7];
+int i,j,k;
+System.out.println("Element of Array");
+for(i=0;i<a.length;i++)
+{
+a[i]=x.nextInt();
+}
+System.out.println("Deccending Order");
+for(i=0;i<a.length;i++)
+{
+for(j=i+1;j<a.length;j++)
+{
+if(a[i]>a[j])
+{
+k=a[j];
+a[j]=a[i];
+a[i]=k;
+}
+}
+}
+for(i=0;i<a.length;i++)
+{
+System.out.println(a[i]);
+}
+System.out.println("Second Minimum Number is="+a[1]);
+
+}
+}
+=========================================================================================================
+Q19.Wap enter an array and search any two element and print the result.
+
+import java.util.*;
+class Q7
+{
+public static void main(String args[])
+{
+Scanner x=new Scanner (System.in);
+int a[]=new int [6];
+int i,j,c=0;
+System.out.println("Enter Array Element");
+for(i=0;i<a.length;i++)
+{
+a[i]=x.nextInt();
+}
+System.out.println("Search First Element");
+int n=x.nextInt();
+System.out.println("Search 2nd Element");
+int p=x.nextInt();
+System.out.println("Search elemnt");
+for(i=0;i<a.length;i++)
+{
+for(j=i+1;j<a.length;j++)
+{
+
+if(a[i]==n&& a[i]==p)
+{ 
+c++;
+}
+}
+}
+if(c>0)
+{
+System.out.println("Found=");
+}
+else
+{
+System.out.println("Not Found");
+}
+}
+}
+====================================================================================================================
+Q20.Wap input two array and merge in third array.
+
+ANS==
+ 
+   import java.util.*;
+class Q10
+{
+public static void main(String args[])
+{
+Scanner x=new Scanner (System.in);
+int a[]=new int[5];
+int b[]=new int[5];
+int c[]=new int[a.length+b.length];
+int i;
+System.out.println("enetr Element of Array");
+for(i=0;i<a.length;i++)
+{
+a[i]=x.nextInt();
+}
+System.out.println("enetr Element of Array b");
+for(i=0;i<b.length;i++)
+{
+b[i]=x.nextInt();
+}
+for(i=0;i<a.length;i++)
+{
+c[i]=a[i];
+}
+for(i=0;i<b.length;i++)
+{
+c[a.length+i]=b[i];
+}
+System.out.println("Merged array c");
+for(i=0;i<c.length;i++)
+{
+System.out.println(c[i]);
+}
+}
+}
+==========================================================================================================
+Q21.a[]={10,20,30,40,50}
+   b[]={1,2,3,4,5}
+ 
+  output array=c[]={10,5,20,4,30,3,40,2,50,1}
+ANS==
+   class Q11
+{
+public static void main(String args[])
+{
+int a[]={10,20,30,40,50};
+int b[]={1,2,3,4,5};
+int c[]=new int [a.length+b.length];
+int i,h=0;
+int s=b.length-1;
+for(i=0;i<a.length;i++)
+{
+c[h]=a[i];
+h++;
+c[h]=b[s];
+h++;
+s--;
+}
+System.out.print("Output is=");
+for(i=0;i<c.length;i++)
+{
+System.out.print(c[i]+" ");
+}
+}
+}
+================================================================================================
+Q22.Wap sort half array in accending and half in decending order
+    input= int [] a={9,1,3,5,6,11,22,66,10,19}.
+    output={1,3,5,6,9,10,66,22,19,11,10},
+
+
+Ans==class Q12
+{
+public static void main(String args[])
+{
+int a[]={9,1,3,5,6,11,22,66,10,19};
+int i,j,k,m;
+System.out.println("Output is");
+for(i=0;i<5;i++)
+{
+for(j=i+1;j<5;j++)
+{
+if(a[i]>a[j])
+{
+k=a[j];
+a[j]=a[i];
+a[i]=k;
+}
+}
+}
+for(i=5;i<10;i++)
+{
+for(j=i+1;j<10;j++)
+{
+if(a[i]<a[j])
+{
+m=a[j];
+a[j]=a[i];
+a[i]=m;
+}
+}
+}
+for(i=0;i<a.length;i++)
+{
+System.out.println(a[i]);
+}
+}
+}
+=========================================================================================
+Q22.WAP input 10 element in array now insert any element at any position
+   ,position and element is taken by user.
+
+import java.util.*;
+class Q1
+{
+public static void main(String args[])
+{
+Scanner x=new Scanner(System.in);
+int i,pos,p,n;
+System.out.println("Enter Size of Array");
+n=x.nextInt();
+int a[]=new int [n+1];
+System.out.println("Enter all elemnt");
+for(i=0;i<n;i++)
+{
+a[i]=x.nextInt();
+}
+System.out.println("the position you Want insert");
+pos=x.nextInt();
+
+System.out.println("Number you Insert");
+p=x.nextInt();
+for(i=a.length-1;i>pos-1;i--)
+{
+a[i]=a[i-1];
+}
+a[pos-1]=p;
+System.out.println("After Inserting");
+for(i=0;i<n;i++)
+{
+System.out.print(a[i]+" ");
+}
+System.out.println(a[n]+" ");
+}
+}
+
+OutPut:
+      D:\Array\Matrix ADD>javac Q1.java
+
+D:\Array\Matrix ADD>java Q1
+Enter Size of Array
+6
+Enter all elemnt
+1
+2
+3
+4
+5
+6
+the position you Want insert
+3
+Number you Insert
+12
+After Inserting
+1 2 12 3 4 5
+==========================================================================================
+=============2D ARRAY
+==========================================================================================
+Q23.Wap crreate an upper triangular matrix.
+  
+ANS=
+    import java.util.*;
+class Q11
+{
+public static void main(String args[])
+{
+Scanner x=new Scanner(System.in);
+int i,j,size,e=0;
+System.out.println("Enter Row And Element");
+int r=x.nextInt();
+int c=x.nextInt();
+int [][]a=new int[r][c];
+      if(r==c)
+{
+   System.out.println("Enter Matrix Element");
+  for(i=0;i<r;i++)
+ {
+  for(j=0;j<c;j++)
+{
+ a[i][j]=x.nextInt();
+}
+}
+  System.out.println("Matrix Element");
+   for(i=0;i<r;i++)
+ {
+  for(j=0;j<c;j++)
+{
+  System.out.print(a[i][j]+" ");
+  }
+ System.out.println();
+}
+   System.out.println("Upper Trangular Matrix");
+
+  for(i=0;i<r;i++)
+{
+  for(j=0;j<c;j++)
+{
+  if(i>j)
+   System.out.print("0"+" ");
+   else
+   System.out.print(a[i][j]+" ");
+    }
+   System.out.println();
+
+   } //outer forloop
+
+}// first for loop
+
+    else
+    System.out.println("Not Square Matrix");
+
+   }// Main
+
+   }//class
+
+Output:D:\Array\Upper And Lower Tringular>javac Q11.java
+
+D:\Array\Upper And Lower Tringular>java Q11
+Enter Row And Element
+2
+2
+Enter Matrix Element
+1
+2
+3
+4
+Matrix Element
+1 2
+3 4
+Upper Trangular Matrix
+1 2
+0 4
+==================================================================
+Q24.Wap crreate an upper triangular matrix.
+
+ANS==
+     import java.util.*;
+class Q12
+{
+public static void main(String args[])
+{
+Scanner x=new Scanner(System.in);
+int i,j,size,e=0;
+System.out.println("Enter Row And Element");
+int r=x.nextInt();
+int c=x.nextInt();
+int [][]a=new int[r][c];
+      if(r==c)
+{
+   System.out.println("Enter Matrix Element");
+  for(i=0;i<r;i++)
+ {
+  for(j=0;j<c;j++)
+{
+ a[i][j]=x.nextInt();
+}
+}
+  System.out.println("Matrix Element");
+   for(i=0;i<r;i++)
+ {
+  for(j=0;j<c;j++)
+{
+  System.out.print(a[i][j]+" ");
+  }
+ System.out.println();
+}
+   System.out.println("Lower Trangular Matrix");
+
+  for(i=0;i<r;i++)
+ {
+  for(j=0;j<c;j++)
+{
+  if(i<j)
+   System.out.print("0"+" ");
+   else
+   System.out.print(a[i][j]+" ");
+    }
+   System.out.println();
+
+   } //outer forloop
+}// first for loop
+
+    else
+    System.out.println("Not Square Matrix");
+   }// Main
+
+   }//class
+
+
+Output:
+      D:\Array\Upper And Lower Tringular>javac Q12.java
+
+D:\Array\Upper And Lower Tringular>java Q12
+Enter Row And Element
+2
+2
+Enter Matrix Element
+1
+2
+3
+4
+Matrix Element
+1 2
+3 4
+Lower Trangular Matrix
+1 0
+3 4
+=================================================================
+
+Q25.Wap enter 3*3 matrix and check it is sparse matrix or not.
+  
+   import java.util.*;
+class Q10
+{
+public static void main(String args[])
+{
+Scanner x=new Scanner(System.in);
+int i,j,size,e=0;
+System.out.println("Enter Row And Element");
+int r=x.nextInt();
+int c=x.nextInt();
+int [][]a=new int[r][c];
+
+   System.out.println("Enter Matrix Element");
+  for(i=0;i<r;i++)
+ {
+  for(j=0;j<c;j++)
+{
+ a[i][j]=x.nextInt();
+}
+}
+   for(i=0;i<r;i++)
+ {
+  for(j=0;j<c;j++)
+{
+  System.out.print(a[i][j]+" ");
+  }
+ System.out.println();
+}
+  for(i=0;i<r;i++)
+ {
+  for(j=0;j<c;j++)
+{
+  if(a[i][j]==0)
+      e++;
+    }
+}  
+   size=r*c;
+   if(e>size/2)
+System.out.println("Sparse Matrix");
+ else
+System.out.println("Not Sparse Matrix");
+}
+}
+
+ Output: 
+        D:\Array\Upper And Lower Tringular>javac Q10.java
+
+D:\Array\Upper And Lower Tringular>java Q10
+Enter Row And Element
+3
+3
+Enter Matrix Element
+1
+2
+3
+0
+0
+0
+0
+0
+0
+1 2 3
+0 0 0
+0 0 0
+Sparse Matrix
+================================================================
+Q26.Wap initialise a 3*3 matrix and find the sum of columns.
+
+ANS==
+     class Q9
+{
+public static void main(String args[])
+{
+ int [][]a={
+           {1,2,3},
+           {4,5,6},
+           {7,8,9}
+             };
+int i,j,sum;
+ System.out.println("Matrix Element");
+  for(i=0;i<3;i++)
+ {
+sum=0;
+ for(j=0;j<3;j++)
+ {
+     sum=sum+a[i][j];
+
+   System.out.print(a[j][i]+" ");    /////for row System.out.print(a[i][j]+" "); 
+}
+
+System.out.print("\tSum="+sum);
+System.out.println();
+}
+}
+}
+
+Output:D:\Array\Upper And Lower Tringular>javac Q9.java
+
+D:\Array\Upper And Lower Tringular>java Q9
+Matrix Element
+1 4 7   Sum=6
+2 5 8   Sum=15
+3 6 9   Sum=24
+==================================================================
+Q27.initialise 3*3 matrix and print the  sum of any two selected element.
+
+   ANS=
+      
+
+class Q7
+{
+public static void main(String args[])
+{
+ int [][]a={
+           {1,2,3},
+           {4,5,6},
+           {7,8,9}
+             };
+int i,j,sum;
+ System.out.println("Matrix Element");
+   for(i=0;i<3;i++)
+    {
+    for(j=0;j<3;j++)
+ {
+   System.out.print(a[i][j]+" ");
+  }
+  System.out.println();
+}
+    System.out.println("Sum of Two element");
+     for(i=0;i<1;i++)
+     {
+      sum=0;
+   for(j=0;j<1;j++)
+     {
+    System.out.print(a[i][j]+" ");
+    }
+sum=sum+a[i][j];
+ System.out.print("\tSum="+sum);
+   System.out.println();
+    }
+   }
+  }
+
+Output:
+ D:\Array\Upper And Lower Tringular>javac Q7.java
+
+D:\Array\Upper And Lower Tringular>java Q7
+Matrix Element
+1 2 3
+4 5 6
+7 8 9
+Sum of Two element
+1       Sum=2
+====================================================================
+
+Q28.initialise 3*3 matrix and print the element with its index value.
+  
+   ANS=
+      class Q5
+{
+public static void main(String args[])
+{
+ int [][]a={
+           {1,2,3},
+           {4,5,6},
+           {7,8,9}
+             };
+int i,j;
+    System.out.println("Index\tMatrix Element");
+       for(i=0;i<3;i++)
+    {
+for(j=0;j<3;j++)
+  {
+  System.out.print("["+i+"]["+j+"]"+a[i][j]+" ");
+ }
+ System.out.println();
+}
+ }
+ }
+OUTPUT:
+       D:\Array\Upper And Lower Tringular>javac Q5.java
+
+D:\Array\Upper And Lower Tringular>java Q5
+Index   Matrix Element
+[0][0]1 [0][1]2 [0][2]3
+[1][0]4 [1][1]5 [1][2]6
+[2][0]7 [2][1]8 [2][2]9
+=============================================================
+Q29.Wap initialise 3*3 matrix  and print transpose of matrix.
+
+ ANS=
+     class Q4
+{
+public static void main(String args[])
+{
+ int [][]a={
+           {1,2,3},
+           {4,5,6},
+           {7,8,9}
+             };
+int i,j;
+ System.out.println("Matrix Element");
+  for(i=0;i<3;i++)
+   {
+for(j=0;j<3;j++)
+{
+ System.out.print(a[i][j]+" ");
+  }
+ System.out.println();
+} 
+System.out.println("Transpose Matrix");
+  for(i=0;i<3;i++)
+   {
+for(j=0;j<3;j++)
+{
+ System.out.print(a[j][i]+" ");
+  }
+  System.out.println();
+   }
+}
+  }
+ OUTPUT:D:\Array\Upper And Lower Tringular>javac Q4.java
+
+D:\Array\Upper And Lower Tringular>java Q4
+Matrix Element
+1 2 3
+4 5 6
+7 8 9
+Transpose Matrix
+1 4 7
+2 5 8
+3 6 9
+=====================================================
+Q30.input two matrix and print sum in third matrix.
+
+ ANS==
+     
+     import java.util.*;
+class Q2
+{
+public static void main(String args[])
+{
+Scanner x=new Scanner(System.in);
+int i,j;
+int [][]a=new int[3][3];
+int[][]b=new int[3][3];
+int [][]c=new int[3][3];
+System.out.println("Element Of Matrix A");
+for(i=0;i<3;i++)
+ {
+  for(j=0;j<3;j++)
+   {
+     a[i][j]=x.nextInt();
+    }
+}
+
+ System.out.println("Element Of Matrix B");
+for(i=0;i<3;i++)
+ {
+  for(j=0;j<3;j++)
+   {
+    b[i][j]=x.nextInt();
+     }  
+       }
+   System.out.println("Element Of Matrix A");
+for(i=0;i<3;i++)
+ {
+  for(j=0;j<3;j++)
+   {
+     System.out.print(a[i][j]+" ");
+        }
+                      System.out.println();
+           }
+           System.out.println("Element Of Matrix B");
+for(i=0;i<3;i++)
+ {
+  for(j=0;j<3;j++)
+   {
+     System.out.print(b[i][j]+" ");
+        }
+                      System.out.println();
+           }
+
+
+       System.out.println("Sum of Matrix");
+            for(i=0;i<3;i++)
+              {
+            for(j=0;j<3;j++)
+                 {
+             c[i][j]=a[i][j]+b[i][j];
+                            }
+                }
+         for(i=0;i<3;i++)
+           { 
+           for(j=0;j<3;j++)
+             {
+             System.out.print(c[i][j]+" ");
+              }
+      System.out.println();
+             }
+               }
+             }
+
+      OUTPUT:
+              D:\Array\Upper And Lower Tringular>javac Q2.java
+
+D:\Array\Upper And Lower Tringular>java Q2
+Element Of Matrix A
+1
+2
+3
+4
+5
+6
+7
+8
+9
+Element Of Matrix B
+9
+8
+7
+6
+5
+4
+3
+2
+1
+Element Of Matrix A
+1 2 3
+4 5 6
+7 8 9
+Element Of Matrix B
+9 8 7
+6 5 4
+3 2 1
+Sum of Matrix
+10 10 10
+10 10 10
+10 10 10
+================================================================
+
+Q31.initialise 3*3 matrix and print the element.
+
+ANS==
+    class Q1
+{
+public static void main(String args[])
+{
+int [][]a={
+            {1,2,3},
+            {4,5,6},
+            {7,8,9}
+          };
+int i,j;
+   System.out.println("Element Matrix");
+   for(i=0;i<3;i++)
+    {
+      for(j=0;j<3;j++)
+       {
+       System.out.print(a[i][j]+" ");
+    
+       }
+    System.out.println();
+     }
+      }// main
+        }//class
+     
+       OutPut:
+       D:\Array\Upper And Lower Tringular>javac Q1.java
+
+D:\Array\Upper And Lower Tringular>java Q1
+Element Matrix
+1 2 3
+4 5 6
+7 8 9
+======================================================================== 
+ Q32.Wap take input of amount and rate and print simple interest of next 10 year continuously.
+
+  ANS=
+     import java.util.*;
+  
+class Q10
+ {
+public static void main(String args[])
+  {
+  Scanner x=new Scanner(System.in);
+    
+   double a,r,si,i=1;
+   System.out.println("Enter Ammount");
+   a=x.nextDouble();
+    System.out.println("Enter Rate of Intrest");
+    r=x.nextDouble();
+    for(i=1;i<=10;i++)
+{
+     si=((a*r*i)/100);
+     System.out.println("Simple Intrest Year"+(0+i)+"="+si);
+    }
+   }
+}
+  
+OUTPUT:
+     D:\Array\Array Multi>javac Q10.java
+
+D:\Array\Array Multi>java Q10
+Enter Ammount
+1200
+Enter Rate of Intrest
+12
+Simple Intrest Year1.0=144.0
+Simple Intrest Year2.0=288.0
+Simple Intrest Year3.0=432.0
+Simple Intrest Year4.0=576.0
+Simple Intrest Year5.0=720.0
+Simple Intrest Year6.0=864.0
+Simple Intrest Year7.0=1008.0
+Simple Intrest Year8.0=1152.0
+Simple Intrest Year9.0=1296.0
+Simple Intrest Year10.0=1440.0
+==================================================================
+Q33.Wap to display menu program and perform task according input after completing ask user to continue or not
+     
+       *****************MENU*****************
+        1.ADD
+        2.SUB
+        3.MULTIPLY
+        4.DIVIDE
+      
+          ENTER YOUR CHOICE=
+
+           ENTER FIRST NO=
+             ENTER SECOND NO=
+
+             RESULT=
+   DO YOU WANT TO CONTINUE PRESS Y=
+ANS=
+  import java.util.*;
+class Q12
+  {
+  public static void main(String args[])
+   {
+  Scanner x=new Scanner(System.in);
+   int n1,n2,c;
+ char ch;
+    do
+{
+  System.out.println("1.Add\n2.Sub\n3.Multi\n4.Divide");
+  System.out.println("Choose your choise");
+  c=x.nextInt();
+   switch(c)
+   {
+   case 1:
+   System.out.println("Enter two Num");
+   n1=x.nextInt();
+   n2=x.nextInt();
+   System.out.println("Add="+(n1+n2));
+    break;
+   case 2: 
+   System.out.println("Enter two Num");
+   n1=x.nextInt();
+   n2=x.nextInt();
+   System.out.println("Sub="+(n1-n2));
+    break;
+    case 3:
+   System.out.println("Enter two Num");
+   n1=x.nextInt();
+   n2=x.nextInt();
+   System.out.println("Multi="+(n1*n2));
+     break;
+      case 4:
+       System.out.println("Enter two Num");
+   n1=x.nextInt();
+   n2=x.nextInt();
+   System.out.println("Divide="+(n1*n2));
+     break;
+     default:
+      System.out.println("Wrong Choise");
+       }
+      
+   System.out.println("Do You Yant to Continue Press Y or y");
+    ch=x.next().charAt(0);
+     }
+     while(ch=='Y'||ch=='y');
+
+    }
+}
+   
+OUTPUT:
+      D:\Array\Array Multi>javac Q12.java
+
+D:\Array\Array Multi>java Q12
+1.Add
+2.Sub
+3.Multi
+4.Divide
+Choose your choise
+2
+Enter two Num
+1
+2
+Sub=-1
+Do You Yant to Continue Press Y or y
+y
+1.Add
+2.Sub
+3.Multi
+4.Divide
+Choose your choise
+1
+Enter two Num
+2
+3
+Add=5
+Do You Yant to Continue Press Y or y
+==============================================
+Q34. Wap input an array and inseart any element at any position.
+
+import java.util.*;
+class Q15
+{
+public static void main(String args[])
+ {
+ Scanner x=new Scanner(System.in);
+ int pos,n,p,i;
+
+  System.out.println("Enter Size of Array");
+    n=x.nextInt();
+    int a[]=new int[n+1];
+    System.out.println("Element Array");
+     for(i=0;i<n;i++)
+     {
+a[i]=x.nextInt();
+     } 
+   System.out.println("Enter THe position you want to insert");
+    pos=x.nextInt();
+     System.out.println("Enter the number do you want to insert");
+       p=x.nextInt();
+ for(i=(a.length-1);i>=(pos-1);i--)
+     {
+    a[i]=a[i-1];
+    }
+     a[pos-1]=p;
+      System.out.println("After inserting");
+     for(i=0;i<n;i++)
+      {
+     System.out.println(a[i]);
+     }
+   System.out.println(a[n]);
+
+   }
+}
+OutpuT:D:\Array\Array Multi>javac Q15.java
+D:\Array\Array Multi>java Q15
+Enter Size of Array
+5
+Element Array
+1
+2
+3
+4
+5
+Enter THe position you want to insert
+3
+Enter the number do you want to insert
+12
+After inserting
+1
+2
+12
+3
+4
+5
+==========================================================
+Q35. Write a program to check whether the given matrix is symmetric or not?
+    [symmetric=Transpose of the matrix is the same as given matrix]
+
+ANS==
+       import java.util.*;
+
+class Q17
+{
+public static void main(String args[])
+ {
+ Scanner x=new Scanner(System.in);
+         int i,j,c=0;
+
+   int [][]a=new int[3][3];
+System.out.println("Enter matrix Element");
+   for(i=0;i<3;i++)
+      {
+     for(j=0;j<3;j++)
+    {
+    a[i][j]=x.nextInt();
+      }
+        }
+    System.out.println("Matrix Form");
+      for(i=0;i<3;i++)
+      {
+     for(j=0;j<3;j++)
+    {
+    System.out.print(a[i][j]+" ");
+       }
+    System.out.println();
+     } 
+        System.out.println("Transpose Matrix");
+         for(i=0;i<3;i++)
+           {
+         for(j=0;j<3;j++)
+          {
+         System.out.print(a[j][i]+" ");
+        }
+    System.out.println();
+          }
+
+          for(i=0;i<3;i++)
+           {
+         for(j=0;j<3;j++)
+          {
+         if(a[i][j]!=a[j][i])
+           {
+              c++;
+
+             }
+        }
+           }
+        if(c==0)
+           System.out.println("Symmetric Matrix");
+            else
+         System.out.println("not Symmetric Matrix");
+      }// main
+        }// class
+
+         OUTPUT:Matrix Form
+2 3 6
+3 4 5
+6 5 9
+Transpose Matrix
+2 3 6
+3 4 5
+6 5 9
+Symmetric Matrix
+============================================================
+Q36.Wap print all palindrome no between 10 to n.
+          
+import java.util.*;
+  class Q18
+   {
+public static void main(String args[])
+  {
+  Scanner x=new Scanner(System.in);
+    System.out.println("Enter the Range Of Number");
+   int n1=x.nextInt();
+   int n2=x.nextInt();
+ 
+   System.out.println("Palindrome Numbers Are:");
+    for(int i=n1;i<=n2;i++)
+      {
+        int n=i;
+        int rev=0;
+      int rem;
+        while(n!=0)
+         {
+        rem=n%10;
+         rev=rev*10+rem;
+       n=n/10;
+  }
+      if(rev==i)
+        {
+       System.out.print(i+" ");
+        }
+        }//for
+       }// main
+     }// class
+    
+      OUTPUT::D:\Array\Array Multi>javac Q18.java
+              D:\Array\Array Multi>java Q18
+Enter the Range Of Number
+10
+100
+Palindrome Numbers Are:
+11 22 33 44 55 66 77 88 99
+=================================================
+MOST IMP  	MOST IMP	MOST IMP	MOST IMP
+=======================================
+Q37 Given an array, rotate the array by one position in clock-wise direction.
+Input:
+N = 5
+A[] = {1, 2, 3, 4, 5}
+
+package Array_Topic;
+
+public class Rotate_Array
+{
+    public static void main(String args[])
+    {
+        int a[]={1,2,3,4,5};
+        int i=0,j=a.length-1,k;
+        while(i!=j)
+        {
+             k=a[i];
+            a[i]=a[j];
+            a[j]=k;
+            i++;
+
+        }
+        System.out.println("Rotate Array");
+          for(i=0;i<a.length;i++)
+          {
+              System.out.print(a[i]+" ");
+          }
+    }
+}
+OutPut:
+Before Rotate
+1 2 3 4 5 
+Rotate Array
+5 1 2 3 4 
+
+===============================================================================================================================================
+
+Q.38  Given an unsorted array arr[] of size N. Rotate the array to the left (counter-clockwise direction) by D steps, where D is a positive integer
+Input:
+N = 5, D = 2
+arr[] = {1,2,3,4,5}
+Output: 3 4 5 1 2
+ProGram--
+
+package Array_Topic;
+
+import java.util.Scanner;
+
+public class Counter_Clockwise_Rotattion
+{
+    public static void main(String args[])
+    {
+        Scanner x=new Scanner(System.in);
+        int i,d;
+        int a[]=new int[8];
+        System.out.println("Enter array Element");
+         for(i=0;i<a.length;i++)
+         {
+             a[i]=x.nextInt();
+
+         }
+        System.out.println("Enter step you rotate");
+         d=x.nextInt();
+
+        for(i=d;i<a.length;i++)
+        {
+            System.out.print(a[i]+" ");
+
+        }
+
+        for(i=0;i<d;i++)
+            {
+               System.out.print(a[i]+" ");
+            }
+                }
+
+    }
+OutPut:
+      Enter array Element
+1
+2
+3
+4
+5
+6
+7
+8
+Enter step you rotate
+4
+5 6 7 8 1 2 3 4 
+========================================================================================================================================================
+
+
+Q39. Given an array A of positive integers. Your task is to find the leaders in the array. An element of array is leader if it is greater than or equal to all the elements to its right side. The rightmost element is always a leader.
+
+ProGram--
+
+   package Array_Topic;
+
+public class Leader_Integer {
+    public static void main(String args[]) {
+        int a[] = {16, 17, 4, 3, 5, 2};
+        int i, j;
+        System.out.println("Array A");
+        for (i = 0; i < a.length; i++) {
+            System.out.print(a[i] + " ");
+        }
+        System.out.println("\nLeader Element");
+        for (i = 0; i < a.length; i++) {
+            for (j = 1 + i; j < a.length ; j++)
+            {
+                if (a[i] <=a[j])
+                    break;
+            }
+
+                    if (j == a.length) {
+                        System.out.println("Leader=" + a[i]);
+                    }
+
+            }
+
+        }
+    }
+
+
+OutPut:
+
+Array A
+16 17 4 3 5 2 
+Leader Element
+Leader=17
+Leader=5
+Leader=2
+=================================================================================================================================================
+
+Q40. Given a sorted array A[] of size N, delete all the duplicates elements from A[].
+ Input:
+N = 5
+Array = {2, 2, 2, 2, 2}
+Output: 2
+ Input:
+N = 3
+Array = {1, 2, 2}
+Output: 1 2
+ProGram--
+package Array_Topic;
+
+public class Duplicate_Array_OneArray
+{
+     public static void main(String args[])
+    {
+        int array[]={1,2,3,3,4,4,5,56,7};
+        int i,j=0;
+
+        System.out.println("Before Duplcate");
+        for(i=0;i<array.length;i++)
+        {
+            System.out.print(array[i]+" ");
+
+        }
+
+        for(i=0;i<array.length;i++)
+        {
+            for(j=i+1;j<array.length;j++) 
+	{
+                if (array[i] == array[j]) {
+                    array[j] = 0;
+                }
+            }
+        }
+        System.out.println("\nAfter Removal Duplicate");
+        for(i=0;i<array.length;i++)
+        {
+            if(array[i]!=0)
+            System.out.print(array[i]+" ");
+        }
+    }
+}
+OutPut:
+     Before Duplcate
+1 2 3 3 4 4 5 56 7 
+After Removal Duplicate
+1 2 3 4 5 56 7 56 7 
+======================================================================================================================================================
+
+Q41. Given an array nums[] of size n, construct a Product Array P (of same size n) such that P[i] is equal to the product of all the elements of nums except nums[i].
+
+ProGram--
+        
+/*
+ Input:
+n = 5
+nums[] = {10, 3, 5, 6, 2}
+Output:
+180 600 360 300 900
+Explanation:
+For i=0, P[i] = 3*5*6*2 = 180.
+For i=1, P[i] = 10*5*6*2 = 600.
+For i=2, P[i] = 10*3*6*2 = 360.
+For i=3, P[i] = 10*3*5*2 = 300.
+For i=4, P[i] = 10*3*5*6 = 900.
+ */
+
+package Array_Topic;
+
+public class Produuct_Array {
+    public static void main(String args[]) {
+        int a[] = {10, 3, 5, 6, 2};
+        int b[] = new int[6];
+        int i, p;
+        System.out.println("Enter Array Element");
+        for (i = 0; i < a.length; i++) {
+            System.out.print(a[i] + " ");
+        }
+        System.out.println("\nProduct Array ");
+        for (i = 0; i < 1; i++) {
+            b[0] = a[1] * a[2] * a[3] * a[4];
+            System.out.print(b[i] + " ");
+        }
+        for (i = 1; i < 2; i++) {
+            b[1] = a[0] * a[2] * a[3];
+
+            System.out.print(b[i] + " ");
+        }
+        for (i = 2; i < 3; i++) {
+            b[2] = a[1] * a[0] * a[3] * a[4];
+            System.out.print(b[i] + " ");
+
+        }
+        for (i = 3; i <4; i++) {
+            b[3] = a[1] * a[0] * a[2] * a[4];
+            System.out.print(b[i] + " ");
+
+        }
+        for (i = 4; i < 5; i++) {
+            b[4] = a[1] * a[0] * a[2] * a[3];
+            System.out.print(b[i] + " ");
+
+        }
+    }
+}
+
+OutPut:
+   Enter Array Element
+10 3 5 6 2 
+Product Array 
+180 300 360 300 900 
+========================================================================================================================================================
+
+Q42. Given an array of distinct elements. Find the third largest element in it.
+
+Suppose you have A[] = {1, 2, 3, 4, 5, 6, 7}, its output will be 5 because it is the 3 largest element in the array A.
+
+OutPut:
+
+     package Array_Topic;
+
+public class Third_Largest {
+    public static void main(String args[]) {
+        int i, j, k;
+        int a[] = {1, 2, 3, 4, 5, 6, 7};
+        System.out.println("Array Element");
+        for (i = 0; i < a.length; i++) {
+            System.out.print(a[i] + " ");
+
+        }
+        System.out.println("\nThird Largest");
+        for (i = 0; i < a.length; i++) {
+            for (j = 1 + i; j < a.length; j++) {
+                if (a[i] < a[j]) {
+                    k = a[j];
+                    a[j] = a[i];
+                    a[i] = k;
+
+                }
+            }
+        }
+        for (i = 2; i < 3; i++) {
+            System.out.print(a[2] + " ");
+        }
+
+    }
+}
+
+OutPut:
+     Array Element
+1 2 3 4 5 6 7 
+Third Largest
+5 
+=========================================================================================================================================================
+
+Q43. You are given an integer N. You need to convert all zeroes of N to 5.
+ Input:
+N = 1004
+Output: 1554
+
+ProGram--
+
+package Array_Topic;
+
+public class Replace_Zeros_Using_Logic {
+    public static void main(String args[]) {
+        int n = 1004;
+        int rem, n1, rev = 0;
+        System.out.println("Number="+n);
+
+        while (n != 0) {
+            rem = n % 10;
+            if (rem == 0)
+                rem = 5;
+            rev = rev * 10 + rem;
+            n = n / 10;
+        }
+
+
+        int rev1 = 0;
+        while (rev != 0) {
+            rem = rev % 10;
+
+            rev1 = rev1 * 10 + rem;
+            rev = rev / 10;
+        }
+        System.out.println("Final Ans");
+        System.out.println(rev1);
+    }
+}
+OutPut:
+     Number=1004
+Final Ans
+1554
+==============================================================================================================================================
+Q44. Given a list of non negative integers, arrange them in such a manner that they form the largest number possible.The result is going to be very large, hence return the result in the form of a string.
+ Input: 
+N = 5
+Arr[] = {3, 30, 34, 5, 9}
+Output: 9534330
+Explanation: Given numbers are {3, 30, 34,
+5, 9}, the arrangement 9534330 gives the
+largest value.
+   
+/*
+Input:
+N = 5
+Arr[] = {3, 30, 34, 5, 9}
+Output: 9534330
+Explanation: Given numbers are {3, 30, 34,
+5, 9}, the arrangement 9534330 gives the
+largest value.
+ */
+package Array_Topic;
+
+public class Largest_Element {
+    public static void main(String args[]) {
+        int a[] = {3, 30, 34, 5, 9};
+
+        int i, d = 2;
+        System.out.println(" array Element");
+        for (i =0; i < a.length; i++) {
+            System.out.print(a[i] + " ");
+        }
+
+        System.out.println(" \nLargest Value");
+
+        for (i =a.length-1; i >=2; i--) {
+            System.out.print(a[i]);
+
+        }
+
+        for (i = 0; i <2; i++) {
+            System.out.print(a[i]);
+        }
+    }
+}
+
+OutPuT:
+     array Element
+3 30 34 5 9  
+Largest Value
+9534330
+========================================================  
+====Q45. FREQUENCY=======
+package SYNTAX_JAVA;
+import java.util.Scanner;
+public class Q20_OVERLOADING {
+    public static void main(String[] args) {
+        int i, j, c;
+        int[] a = {1, 2, 3, 2, 2, 6, 5, 4};
+        int[] b = new int[a.length];
+        int lock = -1;
+        for (i = 0; i < a.length; i++) {
+            c = 1;
+            for (j = i + 1; j < a.length; j++) {
+                if (a[i] == a[j]) {
+                    c++;
+                    b[j] = lock;
+                }
+            }
+            if (b[i] != lock)
+                b[i] = c;
+        }
+        for (i = 0; i < b.length; i++) {
+            if (b[i] != lock)
+                System.out.println(a[i] + " "+b[i]);
+        }
+    }
+}
+=============================================================
+Q46. Java Program to determine whether two matrices are equal Not
+
+    ProGram-
+           
+    package Test_23042022;
+
+import java.util.Scanner;
+
+public class Q7 {
+    public static void main(String[] args) {
+        Scanner x = new Scanner(System.in);
+        int a[][] = new int[3][3];
+        int b[][] = new int[3][3];
+        int i, j, c = 0;
+        System.out.println("Enter elemnt of matrix a");
+        for (i = 0; i < a.length; i++) {
+            for (j = 0; j < 3; j++) {
+                a[i][j] = x.nextInt();
+
+            }
+        }
+        System.out.println("matrix b");
+        for (i = 0; i < a.length; i++) {
+            for (j = 0; j < 3; j++) {
+                b[i][j] = x.nextInt();
+
+            }
+        }
+        System.out.println("matrix elemnt A");
+        for (i = 0; i < a.length; i++) {
+            for (j = 0; j < 3; j++) {
+                System.out.print(a[i][j] + " ");
+            }
+            System.out.println();
+        }
+        System.out.println("Matrix b");
+        for (i = 0; i < a.length; i++) {
+            for (j = 0; j < 3; j++) {
+                System.out.print(b[i][j] + " ");
+            }
+            System.out.println();
+        }
+        System.out.println("Checking matrix condition");
+        for (i = 0; i < a.length; i++) {
+            for (j = 0; j < 3; j++) {
+                if (a[i][j] == b[i][j]) {
+                    c++;
+                }
+
+            }
+        }
+            if (c > 0) {
+                System.out.println("matrix are equal");
+            } else {
+                System.out.println("matrix are not equal");
+            }
+        }
+
+    }
+
+
+OUTput:
+       Enter elemnt of matrix a
+1
+2
+3
+4
+5
+6
+7
+8
+9
+matrix b
+1
+2
+3
+4
+5
+6
+7
+8
+9
+matrix elemnt A
+1 2 3 
+4 5 6 
+7 8 9 
+Matrix b
+1 2 3 
+4 5 6 
+7 8 9 
+Checking matrix condition
+matrix are equal
+====================================================================================================================
+Q47.Wap input an array and find the missing element.
+
+ProGram--
+
+    package Assigenment_25042022;
+
+import java.util.Scanner;
+
+public class Missing_Number
+{
+    public static void main(String[] args) {
+        Scanner x=new Scanner(System.in);
+        int a[]={1,2,3,4,6,7};
+        int expectend_Length=a.length+1;
+        int total_Length=(expectend_Length*(expectend_Length+1)/2);
+       int sum=0;
+        for(int i=0;i<a.length;i++)
+        {
+             sum=sum+a[i];
+        }
+        System.out.println("Missing Number="+(total_Length-sum));
+    }
+}
+
+OutPut:
+Missing Number=5
+==============================================================================
+Q48. Wap input an array and rotate it according to your given no.
+
+ ProGram-
+
+       package Assigenment_25042022;
+
+import java.util.Scanner;
+
+public class Rotate_Step
+{
+    public static void main(String[] args) {
+        Scanner x=new Scanner(System.in);
+        int Array[]=new int[6];
+        int i;
+        System.out.println("Enter Array elemnt");
+        for(i=0;i<Array.length;i++)
+        {
+            Array[i]=x.nextInt();
+        }
+        System.out.println("Rotate the step");
+        int step=x.nextInt();
+        for(i=step;i< Array.length;i++)
+        {
+            System.out.print(Array[i]+" ");
+        }
+        for(i=0;i<step;i++)
+        {
+            System.out.print(Array[i]+" ");
+        }
+    }
+}
+
+OutPut:
+       Enter Array elemnt
+1
+2
+3
+4
+5
+6
+Rotate the step
+3
+4 5 6 1 2 3 4 5 6 
+====================================================================	 	      
+ Q49.Wap input an array and print max and min element without sorting.
+
+   ProGram-
+         package Assigenment_25042022;
+
+import java.util.Scanner;
+
+public class Max_Min
+{
+    public static void main(String[] args) {
+        Scanner x=new Scanner(System.in);
+        int a[]=new int[6];
+
+        int i;
+         int max=a[0];
+
+        System.out.println("Enter Array Element");
+        for(i=0;i<a.length;i++)
+        {
+            a[i]=x.nextInt();
+        }
+
+        for(i=0;i<a.length;i++)
+        {
+            if(a[i]>max)
+
+                max=a[i];
+
+        }
+        int min=a[0];
+
+        for(i=0;i<a.length;i++)
+        {
+            if(a[i]<min)
+
+                min=a[i];
+
+        }
+        System.out.println("Maximun elemnt="+max+"\nMinimum elemnt="+min);
+
+    }
+}
+
+OutPut:
+       Enter Array Element
+1
+4
+7
+9
+3
+4
+Maximun elemnt=9
+Minimum elemnt=1
+=========================================================================
+=========Static block=======
+package static_keyword;
+
+public class static_block 
+
+{
+	static 
+	{
+		System.out.println("hello i am static block");
+	}
+	
+	static 
+	{
+		System.out.println("hello i am static block2");
+	}
+	
+	public static void main(String[] args) 
+	{
+		System.out.println("hello i am main method");
+		
+	}
+	
+	static 
+	{
+		System.out.println("hello i am static block 3");
+	}
+	
+	static 
+	{
+		System.out.println("hello i am static block 4");
+	}
+	
+
+}
+===============================================================================	
+Q50 package Array;
+
+import java.util.Scanner;
+
+public class Triplet
+{
+    public static void main(String[] args)
+    {
+        Scanner x=new Scanner(System.in);
+        int a[]=new int[6];
+        int i,j,sum,c=0;
+        System.out.println("Enter Array Element");
+        for(i=0;i<a.length;i++)
+        {
+            a[i]=x.nextInt();
+        }
+        System.out.println("Finding Triplet");
+        int n=x.nextInt();
+        for(i=0;i<a.length;i++)
+        {
+            for(j=i+1;j<a.length;j++)
+            {
+                sum=a[i]+a[i]+a[i];
+                if(sum==n)
+                {
+                    c++;
+                }
+            }
+        }
+        if(c>0)
+        {
+            System.out.println("Number is Triplet");
+        }
+        else
+        {
+            System.out.println("Not Triplet");
+        }
+
+    }
+}
+================================================================================================
+Q51.DELETE THE ELEMETS FROM ARRAY
+package Weekendpractice;
+
+import java.util.Scanner;
+
+public class DELETE_2
+{
+    public static void main(String args[])
+    {
+        Scanner s=new Scanner (System.in);
+        int a[]={1,2,30,4,5,1,2};
+        //int b[]=new int[a.length];
+        int i,j;
+        System.out.println("Enter the delete number");
+        int del=s.nextInt();
+
+        for(i=0;i<a.length-1;i++)
+        {
+            if(del==a[i])
+            {
+                for(j=i;j<a.length-1;j++)
+                {
+                    a[j]=a[j+1];
+                }
+                break;
+            }
+        }
+        System.out.println("After Deleting");
+        for(i=0;i<a.length-1;i++)
+        {
+            System.out.print(a[i]+" ");
+        }
+    }
+
+}
+==============================================================================================
+ Q52. FIND THE EXPONANAT POWER
+import java.util.*;
+class Baseexpo
+{
+public static void main(String args [])
+{
+Scanner x=new Scanner (System.in);
+int base,expo,temp;
+System.out.println("Enter the base  nu.");
+base=x.nextInt();
+temp=base;
+System.out.println("Enter Exponent");
+expo=x.nextInt();
+for(int i=1;i<exp;i++)
+{
+temp=temp*base;
+}
+System.out.println("result"+base+"power"+exp+"is"+temp);
+}
+}
+=====================================================================================================
+Q53. FIND THE GCD OF 
+package Test_23042022;
+
+
+public class Q3 {
+    public static void main(String[] args)
+    {
+        int n1=60,n2=20;
+        while(n1!=n2)
+        {
+            if(n1>n2)
+                n1=n1-n2;
+
+            else
+
+                n2=n2-n1;
+            }
+
+            System.out.println("Gcd of two Number="+n2);
+
+        }
+
+    }
+========================================================================================
+Q54.Krishnamurthi_Strong_number
+package Most_Asked_problems;
+
+import java.util.Scanner;
+
+public class Krishnamurthi_Strong_number
+{
+    public static void main(String[] args) {
+        Scanner s = new Scanner(System.in);
+        int rem, i, fact, sum = 0;
+        System.out.println("Enter the number");
+        int n = s.nextInt();
+        int a=n;
+        while (n != 0)
+        {
+            fact = 1;
+        i = 1;
+        rem = n % 10;
+        while (i <= rem) {
+            fact = fact * i;
+            i++;
+        }
+        sum = sum + fact;
+        n = n / 10;
+    }
+        if(sum==a)
+        {
+            System.out.println("Strong ");
+        }
+        else
+        {
+            System.out.println("NOT STRONG");
+        }
+
+    }
+}
+=====================================================================================================================================
+package Assign_16_5;
+//Q55.Wap input an array and print all negative element before positive element.
+public class Q9_
+{
+    public static void main(String[] args) {
+        int a[]={1,2,-7,-4,-3,27,8};
+        int i,j;
+        for(i=0; i<a.length; i++)
+        {
+            System.out.println(a[i]);
+        }
+        System.out.println("first negative number than positive");
+        for(i=0; i<a.length; i++) {
+            if (a[i] < 0)
+            {
+                System.out.println(a[i]);
+            }
+        }
+        for(i=0; i<a.length; i++) {
+            if (a[i] > 0) {
+                System.out.println(a[i]);
+            }
+        }
+
+    }
+}
+=============================================================================
+Q56. REMOVE ALL NEGATIVE ELEMENTS FROM ARRAY
+
+import java.util.Scanner;
+
+public class RemoveNegetive {
+    public static void main(String[] args) {
+        Scanner x = new Scanner(System.in);
+        int i, j;
+        int a[] = new int[6];
+        System.out.println("Enter Array Element");
+        for (i = 0; i < a.length; i++)
+        {
+            a[i] = x.nextInt();
+        }
+        System.out.println("Remove Element ");
+            for (i = 0; i < a.length; i++)
+             {
+            if(a[i]<0)
+            {
+                a[i]=0;
+                }
+            }
+            for (i = 0; i < a.length; i++)
+            {
+                if(a[i]!=0)
+                System.out.println(a[i]);
+            }
+
+        }
+
+}
+============================================================================
+Q57.FIND PRIME NUMBER FROM ARRAY
+
+import java.util.Scanner;
+
+public class AtrrayPrime {
+    public static void main(String[] args) {
+        Scanner x = new Scanner(System.in);
+        System.out.println("Eneter Array");
+        int a[] = new int[6];
+        int i, j;
+        for (i = 0; i < a.length; i++) {
+            a[i] = x.nextInt();
+        }
+        System.out.println("Array are");
+        for (i = 0; i < a.length; i++) {
+            System.out.print(a[i] + " ");
+        }
+        System.out.println("\nprime Number Of array");
+
+        for (i = 0; i < a.length; i++)
+        {
+            j = 2;
+            while (j < a[i])
+            {
+                if (a[i] % j == 0)
+                
+                    break;
+                   j++;
+            }
+            if (a[i]==j)
+            {
+                System.out.print(a[i] + " ");
+            }
+        }
+    }
+}
+=================================================================================
+package HashSet;
+
+import java.util.ArrayList;
+import java.util.Collections;
+ 
+
+// sorting id and name or sort using encapsulation in collection..
+class True1
+{
+    private int id;
+    private String name;
+
+        True1(int id,String name)
+        {
+            this.setId(id);
+            this.setName(name);
+        }
+
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+}
+public class Sorting_Encapsation
+{
+    public static void main(String[] args) 
+    {
+        ArrayList<True1> aj=new ArrayList<>();
+        aj.add(new True1(1,"AMOL"));
+        aj.add(new True1(12,"Pratik"));
+        aj.add(new True1(21,"AKSHAY"));
+        aj.add(new True1(32,"Vaibhav"));
+
+
+        System.out.println("===========Student Detail=================");
+        System.out.println("id\t\tName");
+        for(int i=0;i<aj.size();i++)
+        {
+            System.out.println(aj.get(i).getId()+"\t\t"+aj.get(i).getName());
+        }
+
+        System.out.println("=====================================");
+
+
+        System.out.println("Sorting through name:");
+
+        Collections.sort(aj,(aj1,aj2)->
+        {
+            return aj1.getName().compareTo(aj2.getName());
+        });
+
+        System.out.println("id\t\tName");
+        for(int i=0;i<aj.size();i++)
+        {
+            System.out.println(aj.get(i).getId()+"\t\t"+aj.get(i).getName());
+        }
+
+        System.out.println("===================================");
+
+        System.out.println("Sorting through Id:");
+        Collections.sort(aj,(aj1,aj2)->
+                {
+                    Integer l,m;
+                    l=aj1.getId();
+                    m=aj2.getId();
+                    return l.compareTo(m);
+                }
+
+                );
+        System.out.println("id\t\tName");
+        for(int i=0;i<aj.size();i++)
+        {
+            System.out.println(aj.get(i).getId()+"\t\t"+aj.get(i).getName());
+        }
+
+        System.out.println("===================================");
+
+
+    }
+
+}
+=================================================================================
+ 		     
